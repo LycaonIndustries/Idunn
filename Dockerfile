@@ -15,7 +15,7 @@ RUN mkdir -p ../backend && npm run build
 # ──────────────────────────────────────────────
 # Stage 2: Python application
 # ──────────────────────────────────────────────
-FROM python:3.13-slim AS runtime
+FROM python:3.15-slim AS runtime
 
 # System deps: ffmpeg for video frame extraction, curl for healthcheck
 RUN apt-get update && \
